@@ -2,12 +2,13 @@
 
 You can see below the API reference of this module.
 
-### `Invoice(options)`
-This is the constructor that creates a new instance containing the needed
-methods.
+### `Invoice(options)` <sup><small><kbd>function</kbd></small></sup>
+
+This is the constructor that creates a new instance containing the needed methods.
 
 #### Params
 - **Object** `options`: The options for creating the new invoice:
+
  - `config` (Object):
    - `template` (String): The HTML root template.
  - `data` (Object):
@@ -19,13 +20,15 @@ methods.
  - `seller` (Object): Information about seller.
  - `buyer` (Object): Information about buyer.
 
-### `initTemplates(callback)`
+### `initTemplates(callback)` <sup><small><kbd>function</kbd></small></sup>
+
 Inits the HTML templates.
 
 #### Params
 - **Function** `callback`: The callback function.
 
-### `toHtml(output, callback)`
+### `toHtml(output, callback)` <sup><small><kbd>function</kbd></small></sup>
+
 Renders the invoice in HTML format.
 
 #### Params
@@ -35,9 +38,9 @@ Renders the invoice in HTML format.
 #### Return
 - **Invoice** The `Nodeice` instance.
 
-### `convertToSecondary(input)`
-Converts a currency into another currency according to the currency
-balance provided in the options
+### `convertToSecondary(input)` <sup><small><kbd>function</kbd></small></sup>
+
+Converts a currency into another currency according to the currency balance provided in the options
 
 #### Params
 - **Number** `input`: The number that should be converted
@@ -45,7 +48,8 @@ balance provided in the options
 #### Return
 - **Number** The converted input
 
-### `toPdf(options, callback)`
+### `toPdf(options, callback)` <sup><small><kbd>function</kbd></small></sup>
+
 Renders invoice as pdf
 
 #### Params
