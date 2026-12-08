@@ -1,6 +1,6 @@
 {
   "name": "nodeice",
-  "version": "3.0.12",
+  "version": "3.0.13",
   "description": "Another PDF invoice generator",
   "main": "lib/index.js",
   "scripts": {
